@@ -5,41 +5,48 @@ import ollama
 
 def script_writer(channel: str, idea: dict):
     print(f"\n=== Script Writer Agent started ===")
-    print(f"Writing script for: {idea.get('title')}\n")
+    print(f"Writing script for: {idea.get('title')} ({idea.get('type', 'normal')})\n")
+
+    idea_type = idea.get("type", "normal")
+
+    if idea_type == "interactive":
+        extra_instruction = """
+This is an INTERACTIVE video.
+Include clear moments where the child can participate, for example:
+- "Can you find the letter?"
+- "Say it with me!"
+- "Which one is correct?"
+Add short pauses so kids can respond.
+"""
+    else:
+        extra_instruction = "This is a normal story/letter video."
 
     prompt = f"""
-You are the Script Writer for Little Letter Lane (kids YouTube Shorts).
+You are the Script Writer for Little Letter Lane.
 
-Write a short, fun script between 18 and 45 seconds maximum.
+Write a short script between 18 and 32 seconds.
 
-Hard rules:
-- Very simple language a 2-4 year old can enjoy
-- Cute and playful tone
-- Must have ONE exciting moment that is almost overstimulating, then quickly returns to calm
-- Do not make the whole video chaotic
+Rules:
+- Very simple language for ages 1-5
+- Cute and playful
+- One exciting moment that is almost overstimulating, then returns to calm
 - Clear scene-by-scene format
 
-Idea to turn into a script:
+{extra_instruction}
+
+Idea:
 Title: {idea.get("title")}
 Concept: {idea.get("concept")}
-Exciting moment idea: {idea.get("edge_of_overstimulation_scene")}
+Exciting moment: {idea.get("edge_of_overstimulation_scene")}
 
-Use this exact format:
+Use this format:
 
 Scene 1 (0-3s):
-Visual: 
-Voiceover: 
-On-screen text: 
+Visual:
+Voiceover:
+On-screen text:
 
-Scene 2 (3-7s):
-Visual: 
-Voiceover: 
-On-screen text: 
-
-(continue with more scenes)
-
-At the end write:
-Total length: Xs
+Scene 2 ...
 """
 
     response = ollama.chat(
