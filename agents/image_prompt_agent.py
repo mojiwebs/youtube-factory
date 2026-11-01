@@ -33,7 +33,7 @@ Recommended Method: A (full AI scenes) or B (hybrid - character + CapCut motion)
 """
 
     response = ollama.chat(
-        model="llama3.2", messages=[{"role": "user", "content": prompt}]
+        model="llama3.2:1b", messages=[{"role": "user", "content": prompt}]
     )
 
     result = response["message"]["content"]

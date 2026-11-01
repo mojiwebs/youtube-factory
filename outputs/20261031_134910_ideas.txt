@@ -1,0 +1,65 @@
+Here are 5 video ideas in clean JSON format:
+
+```json
+{
+  "rank": 1,
+  "title": "Alphabet Scavenger Hunt",
+  "concept": "Discover and match letters in various textures and objects",
+  "type": "interactive",
+  "why_it_should_work": "This interactive video encourages exploration and discovery in the daily routine, helping young minds develop letter recognition and alphabet knowledge.",
+  "edge_of_overstimulation_scene": {
+    "description": "The video starts with the main character searching through various textures, like fabric and wood, and ending with them finding a letter hidden in a leaf. The overstimulation scene is triggered by the loud sound of the leaf rustling as the main character finds it.",
+    "calm_scene": "The calm scene is shown after the main character finds the letter, with them smiling and the video fading out to black."
+  }
+}
+
+{
+  "rank": 2,
+  "title": "Letter Tracing Adventure",
+  "concept": "Practice letter tracing in a fun and interactive way",
+  "type": "interactive",
+  "why_it_should_work": "This interactive video helps develop fine motor skills and letter recognition, making it a great way to engage young learners.",
+  "edge_of_overstimulation_scene": {
+    "description": "The video starts with the main character tracing letters in different environments, like on a map or on the floor, and ending with them getting frustrated when they can't find the letter in the most challenging environment.",
+    "calm_scene": "The calm scene is shown after the main character completes the tracing, with them taking a deep breath and the video fading out to black."
+  }
+}
+
+{
+  "rank": 3,
+  "title": "Letter Hunt",
+  "concept": "Find and match letters in everyday objects",
+  "type": "normal",
+  "why_it_should_work": "This video encourages young minds to explore the world around them and discover hidden letters, helping them develop letter recognition and alphabet knowledge.",
+  "edge_of_overstimulation_scene": {
+    "description": "The video starts with the main character searching through everyday objects, like toys and household items, and ending with them finding a letter hidden inside a cookie.",
+    "calm_scene": "The calm scene is shown after the main character finds the letter, with them smiling and the video fading out to black."
+  }
+}
+
+{
+  "rank": 4,
+  "title": "Letter Patterns",
+  "concept": "Recognize and create letter patterns in everyday objects",
+  "type": "normal",
+  "why_it_should_work": "This video helps develop problem-solving skills and visual awareness, making it a great way to engage young learners.",
+  "edge_of_overstimulation_scene": {
+    "description": "The video starts with the main character creating letter patterns in different objects, like blocks and shapes, and ending with them being asked to recreate the pattern.",
+    "calm_scene": "The calm scene is shown after the main character recreates the pattern, with them taking a deep breath and the video fading out to black."
+  }
+}
+
+{
+  "rank": 5,
+  "title": "Flashcards",
+  "concept": "Use flashcards to reinforce letter recognition and alphabet knowledge",
+  "type": "normal",
+  "why_it_should_work": "This video helps retain information for long-term memory and recall, making it a great way to support children's learning and development.",
+  "edge_of_overstimulation_scene": {
+    "description": "The video starts with the main character showing flashcards with letters on them and ending with them being asked to recall the letters.",
+    "calm_scene": "The calm scene is shown after the main character recalls the letters, with them smiling and the video fading out to black."
+  }
+}
+```
+
+These ideas are designed to provide a mix of interactive and normal video content, with different types of overstimulation scenes to accommodate different learning styles. The edge_of_overstimulation_scene field provides more detailed information about the overstimulation scene, including the description, calm scene, and the video's outcome.
