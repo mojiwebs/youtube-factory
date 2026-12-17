@@ -1,0 +1,34 @@
+Here is the script for Little Letter Lane:
+
+Scene 1 (0-3s) - HOOK:
+Visual:
+On-screen text: "Learn to Rhyme!"
+Voiceover: "Yay! Let's learn to rhyme!"
+On-screen text: "Meet Lily, a little rabbit!"
+Scene 2 - Entertain:
+Visual:
+On-screen text: "Lily loves to play with words!"
+Voiceover: "She loves to find words that sound the same."
+On-screen text: "Can you find the words LION, LEAF, and LAMP?"
+Scene 3 - Almost Overstimulate:
+Visual:
+On-screen text: "Oh my! So many rhyming words!"
+Voiceover: "Wow, Lily is so excited!"
+On-screen text: "But let's focus on one letter, like L!"
+Scene 4 - Teach/Find:
+Visual:
+On-screen text: "Let's find words that start with L!"
+Voiceover: "We'll look for words like LADDER, LILAC, and LEMON."
+On-screen text: "Can you find these words with Lily?"
+Scene 5 - Celebrate:
+Visual:
+On-screen text: "Yay! We did it!"
+Voiceover: "Lily is so proud of herself!"
+On-screen text: "And you are too! Keep learning and practicing."
+Scene 6 (4-8s) - Almost Calming:
+Visual:
+On-screen text: "Now, let's take a deep breath."
+Voiceover: "And relax, we can take a deep breath."
+On-screen text: "Lily is happy and calm now."
+
+Total length: 28 seconds

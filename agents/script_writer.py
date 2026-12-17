@@ -9,44 +9,66 @@ def script_writer(channel: str, idea: dict):
 
     idea_type = idea.get("type", "normal")
 
+    extra = ""
     if idea_type == "interactive":
-        extra_instruction = """
+        extra = """
 This is an INTERACTIVE video.
-Include clear moments where the child can participate, for example:
-- "Can you find the letter?"
-- "Say it with me!"
-- "Which one is correct?"
-Add short pauses so kids can respond.
+Include clear moments where the child can participate (e.g. "Can you find it?", "Say it with me!").
 """
-    else:
-        extra_instruction = "This is a normal story/letter video."
 
     prompt = f"""
 You are the Script Writer for Little Letter Lane.
 
-Write a short script between 18 and 32 seconds.
+Follow this EXACT structure:
 
-Rules:
-- Very simple language for ages 1-5
-- Cute and playful
-- One exciting moment that is almost overstimulating, then returns to calm
-- Clear scene-by-scene format
+1. HOOK (0-3 seconds) - Strong and exciting attention grabber
+2. Entertain - Fun playful moment
+3. Almost Overstimulate - One exciting peak, then quickly return to calm
+4. Teach / Find - Show the letter only on objects that truly start with that letter
+5. Celebrate - Happy ending + soft call to action
 
-{extra_instruction}
+Hard rules:
+- Age 1-5 years old
+- Very simple language
+- Only use relevant objects (example: for letter L use Lion, Leaf, Lamp, Lollipop, Ladder — never random objects)
+- Keep total length between 20-35 seconds
+- Cute 2D cartoon style feel
+
+{extra}
 
 Idea:
 Title: {idea.get("title")}
 Concept: {idea.get("concept")}
-Exciting moment: {idea.get("edge_of_overstimulation_scene")}
+Exciting moment idea: {idea.get("edge_of_overstimulation_scene")}
 
-Use this format:
+Write the script in this format:
 
-Scene 1 (0-3s):
+Scene 1 (0-3s) - HOOK:
 Visual:
 Voiceover:
 On-screen text:
 
-Scene 2 ...
+Scene 2 - Entertain:
+Visual:
+Voiceover:
+On-screen text:
+
+Scene 3 - Almost Overstimulate:
+Visual:
+Voiceover:
+On-screen text:
+
+Scene 4 - Teach/Find:
+Visual:
+Voiceover:
+On-screen text:
+
+Scene 5 - Celebrate:
+Visual:
+Voiceover:
+On-screen text:
+
+Total length: Xs
 """
 
     response = ollama.chat(

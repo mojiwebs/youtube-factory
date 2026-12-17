@@ -1,0 +1,28 @@
+Here is the list of assets needed for the script:
+
+**Voiceover Needed:**
+
+* Voiceover for the introduction, "Yay! Let's learn to rhyme!" (Scene 1)
+* Voiceover for the "Meet Lily, a little rabbit" and "Lily loves to play with words!" scenes (Scene 2)
+* Voiceover for the "Oh my! So many rhyming words!" scene (Scene 3)
+* Voiceover for the "Let's find words that start with L!" and "Can you find these words with Lily?" scenes (Scene 4)
+* Voiceover for the "Yay! We did it!" scene (Scene 5)
+* Voiceover for the "Now, let's take a deep breath." scene (Scene 6)
+
+**Main Characters:**
+
+* Lily (the little rabbit) (Character)
+
+**Key Scenes & Visuals Needed:**
+
+1. "Hook" (Scene 1): A colorful, animated sequence showing the on-screen text "Learn to Rhyme!" and the voiceover "Yay! Let's learn to rhyme!"
+2. "Entertain" (Scene 2): A fun, animated sequence showing Lily playing with words and finding words that sound the same (LION, LEAF, and LAMP).
+3. "Almost Overstimulate" (Scene 3): A visually stimulating sequence showing Lily finding multiple rhyming words and getting excited.
+4. "Teach/Find" (Scene 4): An animated sequence showing Lily finding words that start with the letter L (LADDER, LILAC, and LEMON).
+5. "Celebrate" (Scene 5): A happy, animated sequence showing Lily's pride and Lily accepting the praise.
+6. "Almost Calming" (Scene 6): A soothing animated sequence showing Lily relaxing and taking a deep breath.
+
+**Recommended Production Method:**
+
+* Method A (Full AI cartoon scenes): This method would be suitable if the animation team is experienced in creating 2D animations with AI-powered characters.
+* Method B (Hybrid - AI characters + CapCut motion): This method would be more suitable if the animation team has experience in combining AI characters with traditional animation techniques using CapCut motion software.

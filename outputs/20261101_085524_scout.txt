@@ -1,0 +1,148 @@
+Here are the top educational shorts about letters and simple learning in practical patterns, clean JSON, with the specified keys:
+
+```json
+{
+  "top_hooks": [
+    {
+      "title": "Hook: Rhyming Words",
+      "description": "Toddlers learn rhyming words by associating sounds with words that rhyme.",
+      "hook": "Rhyming words are a powerful way to teach vocabulary and language skills.",
+      "structure": "Rhyming Words: Rhyming Word Families",
+      "pattern": "Rhyming Word Families",
+      "retention_trick": "Repeat, Repeat, Rhyme!",
+      "thumbnail_pattern": "Rhyming Word Cards",
+      "notes": "Use rhyming words to create interactive games and activities."
+    },
+    {
+      "title": "Hook: Letter Tracing",
+      "description": "Toddlers learn letter shapes and sounds by tracing them on paper.",
+      "hook": "Letter Tracing is a simple and effective way to teach letter recognition.",
+      "structure": "Letter Tracing: Alphabet Scavenger Hunt",
+      "pattern": "Alphabet Scavenger Hunt",
+      "retention_trick": "Practice, Practice, Practice!",
+      "thumbnail_pattern": "Letter Tracing Cards",
+      "notes": "Use letter tracing to create a fun and interactive learning experience."
+    },
+    {
+      "title": "Hook: Word Families",
+      "description": "Toddlers learn word patterns by identifying common letters and sounds.",
+      "hook": "Word Families are a great way to teach vocabulary and reading skills.",
+      "structure": "Word Families: Word Building Activity",
+      "pattern": "Word Families: Building Words",
+      "retention_trick": "Build, Build, Build!",
+      "thumbnail_pattern": "Word Families Charts",
+      "notes": "Use word families to create a fun and engaging language learning experience."
+    }
+  ],
+  "common_structures": [
+    {
+      "title": "Structure: Alphabet Chart",
+      "description": "Toddlers learn letter names and sounds by associating them with a chart.",
+      "structure": "Alphabet Chart: Learning Stations",
+      "pattern": "Alphabet Chart: Station Rotation",
+      "retention_trick": "Learn, Learn, Learn!",
+      "thumbnail_pattern": "Alphabet Chart Cards",
+      "notes": "Use an alphabet chart to create a fun and interactive learning experience."
+    },
+    {
+      "title": "Structure: Sound Sorting",
+      "description": "Toddlers learn letter sounds by sorting them into categories.",
+      "structure": "Sound Sorting: Sound Wheels",
+      "pattern": "Sound Sorting: Wheel of Sound",
+      "retention_trick": "Sound, Sound, Sound!",
+      "thumbnail_pattern": "Sound Sorting Cards",
+      "notes": "Use sound sorting to create a fun and engaging language learning experience."
+    },
+    {
+      "title": "Structure: Word Families Sorting",
+      "description": "Toddlers learn word patterns by sorting words into categories.",
+      "structure": "Word Families Sorting: Word Building Activity",
+      "pattern": "Word Families Sorting: Building Words",
+      "retention_trick": "Build, Build, Build!",
+      "thumbnail_pattern": "Word Families Sorting Charts",
+      "notes": "Use word families sorting to create a fun and engaging language learning experience."
+    }
+  ],
+  "title_patterns": [
+    {
+      "title": "Title Pattern: Rhyming Word Families",
+      "description": "Toddlers learn rhyming word families by associating sounds with words that rhyme.",
+      "pattern": "Rhyming Word Families",
+      "retention_trick": "Repeat, Repeat, Rhyme!",
+      "thumbnail_pattern": "Rhyming Word Cards",
+      "notes": "Use rhyming words to create interactive games and activities."
+    },
+    {
+      "title": "Title Pattern: Alphabet Scavenger Hunt",
+      "description": "Toddlers learn letter recognition by completing an alphabet scavenger hunt.",
+      "pattern": "Alphabet Scavenger Hunt",
+      "retention_trick": "Practice, Practice, Practice!",
+      "thumbnail_pattern": "Alphabet Scavenger Hunt Cards",
+      "notes": "Use alphabet scavenger hunt to create a fun and interactive learning experience."
+    },
+    {
+      "title": "Title Pattern: Word Families Building Words",
+      "description": "Toddlers learn word patterns by building words using letter families.",
+      "pattern": "Word Families Building Words",
+      "retention_trick": "Build, Build, Build!",
+      "thumbnail_pattern": "Word Families Building Cards",
+      "notes": "Use word families to create a fun and engaging language learning experience."
+    }
+  ],
+  "retention_tricks": [
+    {
+      "title": "Retention Trick: Rhyming Words",
+      "description": "Toddlers learn rhyming words by associating sounds with words that rhyme.",
+      "pattern": "Rhyming Word Families",
+      "retention_trick": "Repeat, Repeat, Rhyme!",
+      "thumbnail_pattern": "Rhyming Word Cards",
+      "notes": "Use rhyming words to create interactive games and activities."
+    },
+    {
+      "title": "Retention Trick: Letter Tracing",
+      "description": "Toddlers learn letter recognition by tracing them on paper.",
+      "pattern": "Letter Tracing: Alphabet Scavenger Hunt",
+      "retention_trick": "Practice, Practice, Practice!",
+      "thumbnail_pattern": "Letter Tracing Cards",
+      "notes": "Use letter tracing to create a fun and interactive learning experience."
+    },
+    {
+      "title": "Retention Trick: Word Families Building Words",
+      "description": "Toddlers learn word patterns by building words using letter families.",
+      "pattern": "Word Families Building Words",
+      "retention_trick": "Build, Build, Build!",
+      "thumbnail_pattern": "Word Families Building Cards",
+      "notes": "Use word families to create a fun and engaging language learning experience."
+    }
+  ],
+  "thumbnail_patterns": [
+    {
+      "title": "Thumbnail Pattern: Rhyming Word Cards",
+      "description": "Toddlers learn rhyming words by associating sounds with words that rhyme.",
+      "pattern": "Rhyming Word Families",
+      "thumbnail_pattern": "Rhyming Word Cards",
+      "notes": "Use rhyming words to create interactive games and activities."
+    },
+    {
+      "title": "Thumbnail Pattern: Alphabet Scavenger Hunt Cards",
+      "description": "Toddlers learn letter recognition by completing an alphabet scavenger hunt.",
+      "pattern": "Alphabet Scavenger Hunt",
+      "thumbnail_pattern": "Alphabet Scavenger Hunt Cards",
+      "notes": "Use alphabet scavenger hunt to create a fun and interactive learning experience."
+    },
+    {
+      "title": "Thumbnail Pattern: Word Families Building Cards",
+      "description": "Toddlers learn word patterns by building words using letter families.",
+      "pattern": "Word Families Building Words",
+      "thumbnail_pattern": "Word Families Building Cards",
+      "notes": "Use word families to create a fun and engaging language learning experience."
+    }
+  ],
+  "notes": [
+    "Use a variety of structures and retention tricks to keep toddlers engaged and learning.",
+    "Make learning fun and interactive by incorporating games and activities.",
+    "Use visual aids, such as charts and pictures, to help toddlers understand and remember new concepts.",
+    "Be consistent and repetitive in your teaching methods to help toddlers develop a strong foundation in language skills."
+  ]
+}
+```
